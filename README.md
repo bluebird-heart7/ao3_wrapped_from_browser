@@ -2,7 +2,7 @@
 
 See your year on Archive of Our Own as a summary: how much you read, your top fandoms, ships, characters, tags and authors, and a few fun extremes.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/YOUR-REPO/blob/main/ao3_wrapped.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bluebird-heart7/ao3_wrapped_from_browser/blob/main/ao3_wrapped.ipynb)
 
 ## What you get
 
@@ -65,7 +65,7 @@ To do a different year, change `const YEAR = 2026;` at the top of the script bef
 | "AO3 says slow down" | Nothing. The script waits and continues by itself |
 | "No works from 2026 found" | Check that `YEAR` matches, and that History is turned on in your AO3 Preferences |
 
-##How this was made
+## How this was made
 
 The browser script and the notebook were written with Claude, Anthropic's AI assistant. I described what I wanted, ran it on my own AO3 history, and had the bugs I found fixed along the way. Read the code before running it, as you would with any script.
 
